@@ -231,6 +231,14 @@
       "unchanged": 0,
       "skipped": 0,
       "failed": 0
+    },
+    {
+      "at": "2026-12-12T19:20:09.663640+00:00",
+      "requested": 3,
+      "downloaded": 3,
+      "unchanged": 0,
+      "skipped": 0,
+      "failed": 0
     }
   ],
   "sources": {
@@ -275,11 +283,11 @@
       "status": "downloaded",
       "url": "https://www.sbp.org.pk/assets/document/IR-Corridor-Hist.xls",
       "page": "https://www.sbp.org.pk/ecodata/index2.asp",
-      "path": "data/raw/sbp/sbp_interest_rate_corridor__20261205__IR-Corridor-Hist.xls",
+      "path": "data/raw/sbp/sbp_interest_rate_corridor__20261212__IR-Corridor-Hist.xls",
       "latest_path": "data/raw/sbp/sbp_interest_rate_corridor__latest.xls",
-      "bytes": 221696,
-      "sha256": "d30377edf6783f9901405b6b4eea4b03a69d5808ef617bc664d8ed3adac00030",
-      "fetched_at": "2026-12-05T12:59:16.176964+00:00",
+      "bytes": 222208,
+      "sha256": "b506da9e1e93d8037b3a50a104e3e398f9c84eb68384d41c8d83309a243c1889",
+      "fetched_at": "2026-12-12T19:20:06.623275+00:00",
       "error": null
     },
     "sbp_credit_loans_by_borrower": {
@@ -387,11 +395,11 @@
       "status": "downloaded",
       "url": "https://www.sbp.org.pk/assets/document/Forex_Arch.xlsx",
       "page": "https://www.sbp.org.pk/ecodata/index2.asp",
-      "path": "data/raw/sbp/sbp_forex_reserves__20261205__Forex_Arch.xlsx",
+      "path": "data/raw/sbp/sbp_forex_reserves__20261212__Forex_Arch.xlsx",
       "latest_path": "data/raw/sbp/sbp_forex_reserves__latest.xlsx",
-      "bytes": 84199,
-      "sha256": "9ee56d46231fe637526ef500cc62302d5b626e02c47703c3d6b6b8340840b81d",
-      "fetched_at": "2026-12-05T12:59:19.727579+00:00",
+      "bytes": 84302,
+      "sha256": "4f52799676027a0d7eadd7fa37e56a2b96ffc138c78c725f9fab5476b04f78aa",
+      "fetched_at": "2026-12-12T19:20:09.663572+00:00",
       "error": null
     },
     "sbp_workers_remittances": {
@@ -577,13 +585,13 @@
       "theme": "inflation",
       "tier": 1,
       "status": "downloaded",
-      "url": "https://www.pbs.gov.pk/wp-content/uploads/2020/07/3.-SPI-Report-03.12.2026.xlsx",
+      "url": "https://www.pbs.gov.pk/wp-content/uploads/2020/07/3.-SPI-Report-10.12.2026.xlsx",
       "page": "https://www.pbs.gov.pk/spi",
-      "path": "data/raw/pbs/pbs_spi_weekly__20261205__3.-SPI-Report-03.12.2026.xlsx",
+      "path": "data/raw/pbs/pbs_spi_weekly__20261212__3.-SPI-Report-10.12.2026.xlsx",
       "latest_path": "data/raw/pbs/pbs_spi_weekly__latest.xlsx",
-      "bytes": 142019,
-      "sha256": "8e5db86f9a3171d33c67c28c62d1c88988bfd51ff24abf48ba052eb5c0f6dcae",
-      "fetched_at": "2026-12-05T12:59:14.879142+00:00",
+      "bytes": 144304,
+      "sha256": "c1da300b8bb368496c0739bb0039f11e2d4923b7c723a32c4af43a81b65d3fdf",
+      "fetched_at": "2026-12-12T19:20:04.580091+00:00",
       "error": null
     },
     "pbs_trade_summary_monthly": {
