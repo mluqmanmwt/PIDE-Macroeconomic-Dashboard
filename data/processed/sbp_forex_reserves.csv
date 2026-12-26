@@ -742,6 +742,7 @@ date,series,value,unit,source_id,frequency
 2026-11-27 00:00:00,Reserves with SBP,21605.785176243426,million USD,sbp_forex_reserves,weekly
 2026-12-04 00:00:00,Reserves with SBP,21616.6,million USD,sbp_forex_reserves,weekly
 2026-12-11 00:00:00,Reserves with SBP,21847.7,million USD,sbp_forex_reserves,weekly
+2026-12-18 00:00:00,Reserves with SBP,22550.617494678812,million USD,sbp_forex_reserves,weekly
 2010-10-29 00:00:00,Reserves with banks,7207.1,million USD,sbp_forex_reserves,weekly
 2011-05-07 00:00:00,Reserves with banks,3419.0,million USD,sbp_forex_reserves,weekly
 2011-05-14 00:00:00,Reserves with banks,3410.5,million USD,sbp_forex_reserves,weekly
@@ -1485,6 +1486,7 @@ date,series,value,unit,source_id,frequency
 2026-11-27 00:00:00,Reserves with banks,5131.4,million USD,sbp_forex_reserves,weekly
 2026-12-04 00:00:00,Reserves with banks,5123.5,million USD,sbp_forex_reserves,weekly
 2026-12-11 00:00:00,Reserves with banks,5088.0,million USD,sbp_forex_reserves,weekly
+2026-12-18 00:00:00,Reserves with banks,5076.7,million USD,sbp_forex_reserves,weekly
 2010-10-29 00:00:00,Total liquid FX reserves,19389.7,million USD,sbp_forex_reserves,weekly
 2011-05-07 00:00:00,Total liquid FX reserves,17008.9,million USD,sbp_forex_reserves,weekly
 2011-05-14 00:00:00,Total liquid FX reserves,16966.6,million USD,sbp_forex_reserves,weekly
@@ -2228,6 +2230,7 @@ date,series,value,unit,source_id,frequency
 2026-11-27 00:00:00,Total liquid FX reserves,26737.185176243423,million USD,sbp_forex_reserves,weekly
 2026-12-04 00:00:00,Total liquid FX reserves,26740.1,million USD,sbp_forex_reserves,weekly
 2026-12-11 00:00:00,Total liquid FX reserves,26935.7,million USD,sbp_forex_reserves,weekly
+2026-12-18 00:00:00,Total liquid FX reserves,27627.317494678813,million USD,sbp_forex_reserves,weekly
 2001-02-24 00:00:00,Reserves with SBP,7953.0,million USD,sbp_forex_reserves,monthly
 2001-02-24 00:00:00,Reserves with banks,4495.4,million USD,sbp_forex_reserves,monthly
 2001-02-24 00:00:00,Total liquid FX reserves,12448.4,million USD,sbp_forex_reserves,monthly
