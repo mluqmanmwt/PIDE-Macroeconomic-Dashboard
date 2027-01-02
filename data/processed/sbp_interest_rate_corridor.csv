@@ -1763,6 +1763,11 @@ date,series,value,unit,source_id,frequency
 2026-12-21,Ceiling — Amount,530000.0,million PKR / count,sbp_interest_rate_corridor,daily
 2026-12-22,Ceiling — Amount,245000.0,million PKR / count,sbp_interest_rate_corridor,daily
 2026-12-23,Ceiling — Amount,300000.0,million PKR / count,sbp_interest_rate_corridor,daily
+2026-12-24,Ceiling — Amount,2500.0,million PKR / count,sbp_interest_rate_corridor,daily
+2026-12-28,Ceiling — Amount,385700.0,million PKR / count,sbp_interest_rate_corridor,daily
+2026-12-29,Ceiling — Amount,163000.0,million PKR / count,sbp_interest_rate_corridor,daily
+2026-12-30,Ceiling — Amount,165500.0,million PKR / count,sbp_interest_rate_corridor,daily
+2026-12-31,Ceiling — Amount,252200.0,million PKR / count,sbp_interest_rate_corridor,daily
 2009-08-13,Ceiling — Institutions,1.0,million PKR / count,sbp_interest_rate_corridor,daily
 2009-08-21,Ceiling — Institutions,0.0,million PKR / count,sbp_interest_rate_corridor,daily
 2009-08-28,Ceiling — Institutions,0.0,million PKR / count,sbp_interest_rate_corridor,daily
@@ -3527,6 +3532,11 @@ date,series,value,unit,source_id,frequency
 2026-12-21,Ceiling — Institutions,1.0,million PKR / count,sbp_interest_rate_corridor,daily
 2026-12-22,Ceiling — Institutions,1.0,million PKR / count,sbp_interest_rate_corridor,daily
 2026-12-23,Ceiling — Institutions,1.0,million PKR / count,sbp_interest_rate_corridor,daily
+2026-12-24,Ceiling — Institutions,1.0,million PKR / count,sbp_interest_rate_corridor,daily
+2026-12-28,Ceiling — Institutions,4.0,million PKR / count,sbp_interest_rate_corridor,daily
+2026-12-29,Ceiling — Institutions,2.0,million PKR / count,sbp_interest_rate_corridor,daily
+2026-12-30,Ceiling — Institutions,3.0,million PKR / count,sbp_interest_rate_corridor,daily
+2026-12-31,Ceiling — Institutions,10.0,million PKR / count,sbp_interest_rate_corridor,daily
 2009-08-13,Floor — Amount,0.0,million PKR / count,sbp_interest_rate_corridor,daily
 2009-08-21,Floor — Amount,6550.0,million PKR / count,sbp_interest_rate_corridor,daily
 2009-08-28,Floor — Amount,12100.0,million PKR / count,sbp_interest_rate_corridor,daily
@@ -5540,6 +5550,11 @@ date,series,value,unit,source_id,frequency
 2026-12-21,Floor — Amount,55000.0,million PKR / count,sbp_interest_rate_corridor,daily
 2026-12-22,Floor — Amount,47000.0,million PKR / count,sbp_interest_rate_corridor,daily
 2026-12-23,Floor — Amount,45000.0,million PKR / count,sbp_interest_rate_corridor,daily
+2026-12-24,Floor — Amount,129000.0,million PKR / count,sbp_interest_rate_corridor,daily
+2026-12-28,Floor — Amount,81000.0,million PKR / count,sbp_interest_rate_corridor,daily
+2026-12-29,Floor — Amount,77000.0,million PKR / count,sbp_interest_rate_corridor,daily
+2026-12-30,Floor — Amount,47000.0,million PKR / count,sbp_interest_rate_corridor,daily
+2026-12-31,Floor — Amount,79100.0,million PKR / count,sbp_interest_rate_corridor,daily
 2009-08-13,Floor — Institutions,0.0,million PKR / count,sbp_interest_rate_corridor,daily
 2009-08-21,Floor — Institutions,9.0,million PKR / count,sbp_interest_rate_corridor,daily
 2009-08-28,Floor — Institutions,8.0,million PKR / count,sbp_interest_rate_corridor,daily
@@ -7553,3 +7568,8 @@ date,series,value,unit,source_id,frequency
 2026-12-21,Floor — Institutions,1.0,million PKR / count,sbp_interest_rate_corridor,daily
 2026-12-22,Floor — Institutions,1.0,million PKR / count,sbp_interest_rate_corridor,daily
 2026-12-23,Floor — Institutions,1.0,million PKR / count,sbp_interest_rate_corridor,daily
+2026-12-24,Floor — Institutions,2.0,million PKR / count,sbp_interest_rate_corridor,daily
+2026-12-28,Floor — Institutions,1.0,million PKR / count,sbp_interest_rate_corridor,daily
+2026-12-29,Floor — Institutions,1.0,million PKR / count,sbp_interest_rate_corridor,daily
+2026-12-30,Floor — Institutions,2.0,million PKR / count,sbp_interest_rate_corridor,daily
+2026-12-31,Floor — Institutions,4.0,million PKR / count,sbp_interest_rate_corridor,daily

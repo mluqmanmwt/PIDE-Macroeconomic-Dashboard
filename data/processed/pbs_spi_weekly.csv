@@ -1,31 +1,31 @@
 date,series,value,unit,source_id,frequency
-2026-12-24,SPI Combined — % change WoW,0.3769667832167869,%,pbs_spi_weekly,weekly
-2026-12-24,SPI Combined — % change YoY,9.291535304265054,%,pbs_spi_weekly,weekly
-2026-12-24,SPI Combined — index,367.46,index (2015-16 = 100),pbs_spi_weekly,weekly
-2026-12-24,SPI Combined — index previous week,366.08,index (2015-16 = 100),pbs_spi_weekly,weekly
-2026-12-24,SPI Combined — index year ago,336.22,index (2015-16 = 100),pbs_spi_weekly,weekly
-2026-12-24,"SPI Q1 (Upto Rs. 17,732) — % change WoW",0.4250527797325674,%,pbs_spi_weekly,weekly
-2026-12-24,"SPI Q1 (Upto Rs. 17,732) — % change YoY",9.435582822085891,%,pbs_spi_weekly,weekly
-2026-12-24,"SPI Q1 (Upto Rs. 17,732) — index",356.76,index (2015-16 = 100),pbs_spi_weekly,weekly
-2026-12-24,"SPI Q1 (Upto Rs. 17,732) — index previous week",355.25,index (2015-16 = 100),pbs_spi_weekly,weekly
-2026-12-24,"SPI Q1 (Upto Rs. 17,732) — index year ago",326.0,index (2015-16 = 100),pbs_spi_weekly,weekly
-2026-12-24,"SPI Q2 (Rs. 17,733 - 22,888) — % change WoW",0.5619705314955183,%,pbs_spi_weekly,weekly
-2026-12-24,"SPI Q2 (Rs. 17,733 - 22,888) — % change YoY",10.155580056351837,%,pbs_spi_weekly,weekly
-2026-12-24,"SPI Q2 (Rs. 17,733 - 22,888) — index",359.68,index (2015-16 = 100),pbs_spi_weekly,weekly
-2026-12-24,"SPI Q2 (Rs. 17,733 - 22,888) — index previous week",357.67,index (2015-16 = 100),pbs_spi_weekly,weekly
-2026-12-24,"SPI Q2 (Rs. 17,733 - 22,888) — index year ago",326.52,index (2015-16 = 100),pbs_spi_weekly,weekly
-2026-12-24,"SPI Q3 (Rs. 22,889 - 29,517) — % change WoW",0.4026490066224966,%,pbs_spi_weekly,weekly
-2026-12-24,"SPI Q3 (Rs. 22,889 - 29,517) — % change YoY",8.779381798352603,%,pbs_spi_weekly,weekly
-2026-12-24,"SPI Q3 (Rs. 22,889 - 29,517) — index",379.02,index (2015-16 = 100),pbs_spi_weekly,weekly
-2026-12-24,"SPI Q3 (Rs. 22,889 - 29,517) — index previous week",377.5,index (2015-16 = 100),pbs_spi_weekly,weekly
-2026-12-24,"SPI Q3 (Rs. 22,889 - 29,517) — index year ago",348.43,index (2015-16 = 100),pbs_spi_weekly,weekly
-2026-12-24,"SPI Q4 (Rs. 29,518 - 44,175) — % change WoW",0.33579213916108586,%,pbs_spi_weekly,weekly
-2026-12-24,"SPI Q4 (Rs. 29,518 - 44,175) — % change YoY",8.636309452854945,%,pbs_spi_weekly,weekly
-2026-12-24,"SPI Q4 (Rs. 29,518 - 44,175) — index",364.54,index (2015-16 = 100),pbs_spi_weekly,weekly
-2026-12-24,"SPI Q4 (Rs. 29,518 - 44,175) — index previous week",363.32,index (2015-16 = 100),pbs_spi_weekly,weekly
-2026-12-24,"SPI Q4 (Rs. 29,518 - 44,175) — index year ago",335.56,index (2015-16 = 100),pbs_spi_weekly,weekly
-2026-12-24,"SPI Q5 (Above Rs. 44,175) — % change WoW",0.29725043349021973,%,pbs_spi_weekly,weekly
-2026-12-24,"SPI Q5 (Above Rs. 44,175) — % change YoY",8.834333841053677,%,pbs_spi_weekly,weekly
-2026-12-24,"SPI Q5 (Above Rs. 44,175) — index",364.41,index (2015-16 = 100),pbs_spi_weekly,weekly
-2026-12-24,"SPI Q5 (Above Rs. 44,175) — index previous week",363.33,index (2015-16 = 100),pbs_spi_weekly,weekly
-2026-12-24,"SPI Q5 (Above Rs. 44,175) — index year ago",334.83,index (2015-16 = 100),pbs_spi_weekly,weekly
+2026-12-31,SPI Combined — % change WoW,0.4653567735263664,%,pbs_spi_weekly,weekly
+2026-12-31,SPI Combined — % change YoY,10.543178823811246,%,pbs_spi_weekly,weekly
+2026-12-31,SPI Combined — index,369.17,index (2015-16 = 100),pbs_spi_weekly,weekly
+2026-12-31,SPI Combined — index previous week,367.46,index (2015-16 = 100),pbs_spi_weekly,weekly
+2026-12-31,SPI Combined — index year ago,333.96,index (2015-16 = 100),pbs_spi_weekly,weekly
+2026-12-31,"SPI Q1 (Upto Rs. 17,732) — % change WoW",0.7147662293979238,%,pbs_spi_weekly,weekly
+2026-12-31,"SPI Q1 (Upto Rs. 17,732) — % change YoY",10.904994135440461,%,pbs_spi_weekly,weekly
+2026-12-31,"SPI Q1 (Upto Rs. 17,732) — index",359.31,index (2015-16 = 100),pbs_spi_weekly,weekly
+2026-12-31,"SPI Q1 (Upto Rs. 17,732) — index previous week",356.76,index (2015-16 = 100),pbs_spi_weekly,weekly
+2026-12-31,"SPI Q1 (Upto Rs. 17,732) — index year ago",323.98,index (2015-16 = 100),pbs_spi_weekly,weekly
+2026-12-31,"SPI Q2 (Rs. 17,733 - 22,888) — % change WoW",0.6756005338078381,%,pbs_spi_weekly,weekly
+2026-12-31,"SPI Q2 (Rs. 17,733 - 22,888) — % change YoY",11.579823128832473,%,pbs_spi_weekly,weekly
+2026-12-31,"SPI Q2 (Rs. 17,733 - 22,888) — index",362.11,index (2015-16 = 100),pbs_spi_weekly,weekly
+2026-12-31,"SPI Q2 (Rs. 17,733 - 22,888) — index previous week",359.68,index (2015-16 = 100),pbs_spi_weekly,weekly
+2026-12-31,"SPI Q2 (Rs. 17,733 - 22,888) — index year ago",324.53,index (2015-16 = 100),pbs_spi_weekly,weekly
+2026-12-31,"SPI Q3 (Rs. 22,889 - 29,517) — % change WoW",0.5778059205318868,%,pbs_spi_weekly,weekly
+2026-12-31,"SPI Q3 (Rs. 22,889 - 29,517) — % change YoY",10.036369934187732,%,pbs_spi_weekly,weekly
+2026-12-31,"SPI Q3 (Rs. 22,889 - 29,517) — index",381.21,index (2015-16 = 100),pbs_spi_weekly,weekly
+2026-12-31,"SPI Q3 (Rs. 22,889 - 29,517) — index previous week",379.02,index (2015-16 = 100),pbs_spi_weekly,weekly
+2026-12-31,"SPI Q3 (Rs. 22,889 - 29,517) — index year ago",346.44,index (2015-16 = 100),pbs_spi_weekly,weekly
+2026-12-31,"SPI Q4 (Rs. 29,518 - 44,175) — % change WoW",0.5431502715751151,%,pbs_spi_weekly,weekly
+2026-12-31,"SPI Q4 (Rs. 29,518 - 44,175) — % change YoY",9.917528864897278,%,pbs_spi_weekly,weekly
+2026-12-31,"SPI Q4 (Rs. 29,518 - 44,175) — index",366.52,index (2015-16 = 100),pbs_spi_weekly,weekly
+2026-12-31,"SPI Q4 (Rs. 29,518 - 44,175) — index previous week",364.54,index (2015-16 = 100),pbs_spi_weekly,weekly
+2026-12-31,"SPI Q4 (Rs. 29,518 - 44,175) — index year ago",333.45,index (2015-16 = 100),pbs_spi_weekly,weekly
+2026-12-31,"SPI Q5 (Above Rs. 44,175) — % change WoW",0.3594851952471174,%,pbs_spi_weekly,weekly
+2026-12-31,"SPI Q5 (Above Rs. 44,175) — % change YoY",10.027377478263503,%,pbs_spi_weekly,weekly
+2026-12-31,"SPI Q5 (Above Rs. 44,175) — index",365.72,index (2015-16 = 100),pbs_spi_weekly,weekly
+2026-12-31,"SPI Q5 (Above Rs. 44,175) — index previous week",364.41,index (2015-16 = 100),pbs_spi_weekly,weekly
+2026-12-31,"SPI Q5 (Above Rs. 44,175) — index year ago",332.39,index (2015-16 = 100),pbs_spi_weekly,weekly
